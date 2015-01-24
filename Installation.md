@@ -36,38 +36,34 @@ After preparing the database is ready, it's now continue with settings up the sc
 Go to this directory : genixcms -> inc -> config
 Open config.php with text editor you have, eg: notepad, notepad++, sublime, bluefish, etc.
 
-`
-<?php
+`<?php`
 
-define('GX_URL' , 'http://localhost/genixcms'); // replace this with your own domain, this is must. Currently this variable is still used as main variable. Will be removed on the next update.
+`define('GX_URL' , 'http://localhost/genixcms');` // replace this with your own domain, this is must. Currently this variable is still used as main variable. Will be removed on the next update.
  
-// DB CONFIG
+`// DB CONFIG`
 
-define('DB_HOST', 'localhost'); // set your database hostname, default is localhost
+`define('DB_HOST', 'localhost');` // set your database hostname, default is localhost
 
-define('DB_NAME', 'user_newdatabase'); // set your databasename
+`define('DB_NAME', 'user_newdatabase');` // set your databasename
 
-define('DB_PASS', ''); // set your database password
+`define('DB_PASS', '');` // set your database password
 
-define('DB_USER', 'user_newuser'); // set your database username
+`define('DB_USER', 'user_newuser');` // set your database username
 
-define('DB_DRIVER', 'mysql'); // leave it as mysql, no more dbdriver tested yet.
+`define('DB_DRIVER', 'mysql');` // leave it as mysql, no more dbdriver tested yet.
 
  
  
-define('THEME', 'default'); // you can replace it with your themes.
+`define('THEME', 'default');` // you can replace it with your themes.
 
-define('GX_LANG', 'english'); // currently we are still managing the language.
+`define('GX_LANG', 'english');` // currently we are still managing the language.
 
-define('SMART_URL', false); //set 'true' if you want use SMART URL (SEO Friendly URL)
+`define('SMART_URL', false);` //set 'true' if you want use SMART URL (SEO Friendly URL)
 
-define('GX_URL_PREFIX', '.html'); // if you set this, you must replace the .htaccess file.
+`define('GX_URL_PREFIX', '.html');` // if you set this, you must replace the .htaccess file.
 
-define('SECURITY', '9234qrioq@)(1-k23#-01iqjiq012iajdq'); // don't remove, or replace this part. this is for security and password generator.
+`define('SECURITY', '9234qrioq@)(1-k23#-01iqjiq012iajdq');` // don't remove, or replace this part. this is for security and password generator.
 
-`
-
-`asdf`
 
 fill in the necessary value. After the values are set, save it. 
 
