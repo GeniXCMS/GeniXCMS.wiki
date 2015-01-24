@@ -38,6 +38,7 @@ Open config.php with text editor you have, eg: notepad, notepad++, sublime, blue
 
 `
 <?php
+
 define('GX_URL' , 'http://localhost/genixcms'); // replace this with your own domain, this is must. Currently this variable is still used as main variable. Will be removed on the next update.
  
 // DB CONFIG
@@ -65,6 +66,8 @@ define('GX_URL_PREFIX', '.html'); // if you set this, you must replace the .htac
 define('SECURITY', '9234qrioq@)(1-k23#-01iqjiq012iajdq'); // don't remove, or replace this part. this is for security and password generator.
 
 `
+
+`asdf`
 
 fill in the necessary value. After the values are set, save it. 
 
