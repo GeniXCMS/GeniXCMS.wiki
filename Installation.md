@@ -35,6 +35,7 @@ After preparing the database is ready, it's now continue with settings up the sc
 
 Go to this directory : genixcms -> inc -> config
 Open config.php with text editor you have, eg: notepad, notepad++, sublime, bluefish, etc.
+
 `<?php
 define('GX_URL' , 'http://localhost/genixcms'); // replace this with your own domain, this is must. Currently this variable is still used as 
 main variable. Will be removed on the next update.
